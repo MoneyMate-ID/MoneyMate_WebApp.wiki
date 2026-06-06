@@ -1,1 +1,1 @@
-![banner](https://app.moneymate.id/images/banner1.png)
+![banner](https://raw.githubusercontent.com/MoneyMate-ID/MoneyMate_WebApp/refs/heads/main/homelanding.png)
