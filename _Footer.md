@@ -1,1 +1,1 @@
-![banner](https://raw.githubusercontent.com/MoneyMate-ID/MoneyMate_WebApp/refs/heads/main/homelanding.png)
+![banner](https://github.com/AsyrafRF/MoneyMate_WebApp/blob/57bec30362fd081ba5b747a85438227bafcc5d74/assets/homelanding.png)
